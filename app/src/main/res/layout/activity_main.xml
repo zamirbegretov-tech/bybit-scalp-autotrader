@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#111318">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Scalp Autotrader" android:textColor="#E8EAF0" android:textSize="24sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DEMO по умолчанию: локальный paper-счёт. TESTNET — тестовая биржа. REAL — только после явного подтверждения и с API ключами."
+            android:textColor="#9AA3B2" android:textSize="12sp" android:layout_marginBottom="12dp"/>
+
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Статус: —" android:textColor="#E8EAF0" android:textSize="15sp"
+            android:background="#1B1F2A" android:padding="12dp"/>
+        <TextView android:id="@+id/priceText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Цена: —" android:textColor="#9FE3B0" android:textSize="20sp" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/signalText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Сигнал: —" android:textColor="#E8EAF0" android:textSize="13sp" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/positionText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Позиция: нет" android:textColor="#F2C078" android:textSize="14sp" android:layout_marginTop="8dp"
+            android:background="#1B1F2A" android:padding="12dp"/>
+        <TextView android:id="@+id/balanceText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Демо-баланс: —" android:textColor="#E8EAF0" android:textSize="14sp" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/historyText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="История: пусто" android:textColor="#9AA3B2" android:textSize="12sp" android:layout_marginTop="8dp"
+            android:background="#1B1F2A" android:padding="12dp"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#2A3140" android:layout_marginTop="14dp" android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Настройки" android:textColor="#E8EAF0" android:textStyle="bold"/>
+
+        <EditText android:id="@+id/symbolInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Символ (BTCUSDT)" android:textColor="#E8EAF0" android:textColorHint="#7A8495" android:singleLine="true"/>
+        <EditText android:id="@+id/riskInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Риск на сделку % (1.0)" android:inputType="numberDecimal" android:textColor="#E8EAF0" android:textColorHint="#7A8495"/>
+        <EditText android:id="@+id/apiKeyInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="API Key (TESTNET / REAL)" android:textColor="#E8EAF0" android:textColorHint="#7A8495" android:singleLine="true"/>
+        <EditText android:id="@+id/apiSecretInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="API Secret (TESTNET / REAL)" android:inputType="textPassword" android:textColor="#E8EAF0" android:textColorHint="#7A8495" android:singleLine="true"/>
+
+        <Spinner android:id="@+id/exchangeSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+        <Spinner android:id="@+id/modeSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+
+        <Switch android:id="@+id/autoSwitch" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Авто-торговля" android:textColor="#E8EAF0" android:layout_marginTop="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <Button android:id="@+id/saveBtn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Сохранить"/>
+            <Button android:id="@+id/scanBtn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="Скан сейчас"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/resetBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Сбросить демо-счёт"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:textColor="#9AA3B2" android:textSize="11sp"
+            android:text="Дисклеймер: не финансовая рекомендация. Авто-торговля может привести к убыткам. Начинайте с DEMO. Для REAL используйте ключи с ограниченными правами (только торговля, без вывода), небольшую сумму и лимиты риска."/>
+    </LinearLayout>
+</ScrollView>

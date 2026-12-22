@@ -1,0 +1,25 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.dex
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS / temp
+.DS_Store
+*.log
+*.tmp
+
+# Secrets — never commit API keys or local state
+*.keystore
+*.jks
+secrets.properties
+paper_state.json
