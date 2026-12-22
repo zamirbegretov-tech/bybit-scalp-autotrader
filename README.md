@@ -16,12 +16,12 @@ Android-приложение для скальпинга криптовалют 
 Kotlin, Android SDK 34 (minSdk 26), OkHttp, Coroutines, EncryptedSharedPreferences, Gradle 8.x (AGP 8.5.2).
 
 ## Сборка
-APK собирается автоматически в GitHub Actions (`.github/workflows/build-apk.yml`) при пуше в `main`/`master` или вручную через `workflow_dispatch`. Артефакт: `scalp-autotrader-debug-apk`.
-
 Локально: откройте папку в Android Studio и выполните `./gradlew assembleDebug` (нужны JDK 17 и Android SDK 34).
 
+CI-workflow для автоматической сборки APK можно добавить позже: файл `.github/workflows/build-apk.yml` требует токен GitHub со scope `workflow`.
+
 ## Тесты
-`./gradlew testDebugUnitTest` — проверка индикаторов, сигналов и расчёта TP/SL. Тесты также запускаются в CI.
+`./gradlew testDebugUnitTest` — проверка индикаторов, сигналов и расчёта TP/SL.
 
 ## Безопасность и дисклеймер
 - Начинайте с `DEMO`, затем `TESTNET`; для `REAL` используйте ключи только с правом торговли (без вывода), с минимальной суммой.
@@ -29,7 +29,7 @@ APK собирается автоматически в GitHub Actions (`.github/
 - Это учебный проект, не финансовая рекомендация. Автоторговля может привести к убыткам.
 
 ## План development
-- [x] Базовый движок, стратегия, DEMO-счёт, CI сборки APK
+- [x] Базовый движок, стратегия, DEMO-счёт
 - [x] Режим TESTNET (Bybit / Binance testnet endpoints) и защита от ложного открытия позиции при ошибке ордера
 - [x] Исправление расчёта размера позиции по риску и юнит-тесты стратегии
 - [ ] Настраиваемый интервал скана и расширенная статистика по сделкам
